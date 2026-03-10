@@ -88,4 +88,4 @@ without affecting UI or business logic.
 Pagination ensures that even if there are 1000+ notes, only a small portion (10 at a time) is loaded into memory.
 
 4. Local Database Optimization
-SQLite queries are optimized for reading cached notes quickly, reducing server load and improving performance for large datasets.
+SQLite queries are optimized for reading cached notes quickly, reducing server load and improving performance for large datasets.# Smart-Notes
