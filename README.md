@@ -50,28 +50,8 @@ When the device is online:
 The project follows Clean Architecture with a feature-based folder structure, which makes the application scalable and maintainable.
 
 Example structure:
-lib/
- ├── core/
- │    ├── database/
- │    ├── network/
- │    └── utils/
- │
- ├── features/
- │    └── notes/
- │         ├── data/
- │         │     ├── datasources/
- │         │     ├── models/
- │         │     └── repositories/
- │         │
- │         ├── domain/
- │         │     ├── entities/
- │         │     ├── repositories/
- │         │     └── usecases/
- │         │
- │         └── presentation/
- │               ├── bloc/
- │               ├── pages/
- │               └── widgets/
+<img width="415" height="449" alt="Screenshot 2026-03-10 at 12 45 57 PM" src="https://github.com/user-attachments/assets/227c4e8f-9fca-4274-aae3-a7341d3c0655" />
+
 
 ## Scalability Benefits
 
