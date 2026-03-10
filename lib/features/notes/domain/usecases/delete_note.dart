@@ -1,0 +1,11 @@
+import 'package:smart_note/features/notes/domain/repositories/notes_repository.dart';
+
+class DeleteNote {
+  final NotesRepository repository;
+
+  DeleteNote(this.repository);
+
+  Future<void> call(String id) {
+    return repository.deleteNote(id);
+  }
+}
